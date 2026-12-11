@@ -1,0 +1,13 @@
+"environment","location","region","year","rainfall_mm","disease_pressure"
+"Manh_2025","Manhattan","East","2025",635,2.26
+"Manh_2026","Manhattan","East","2026",399,0.61
+"Hutc_2025","Hutchinson","Central","2025",543,1.47
+"Hutc_2026","Hutchinson","Central","2026",329,0.37
+"Hays_2025","Hays","Central","2025",464,1.32
+"Hays_2026","Hays","Central","2026",325,0
+"Gard_2025","Garden City","West","2025",365,0.4
+"Gard_2026","Garden City","West","2026",247,0
+"Colb_2025","Colby","West","2025",363,0.43
+"Colb_2026","Colby","West","2026",243,0
+"Trib_2025","Tribune","West","2025",288,0
+"Trib_2026","Tribune","West","2026",182,0
